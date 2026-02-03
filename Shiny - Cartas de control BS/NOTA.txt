@@ -1,0 +1,4 @@
+Debe cargar la familia y las funciones BS6 y dBS6.
+
+Los datasets fueron pensados como pruebas para asegurar el buen funcionamiento del shiny. 
+El dataset de ciclos fue sacado del articulo de Birnbaum Saunders de 1969: "https://apps.dtic.mil/sti/tr/pdf/AD0671968.pdf" (pag 26 del pdf)
